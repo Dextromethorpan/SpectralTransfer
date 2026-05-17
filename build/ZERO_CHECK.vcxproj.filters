@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Luciano Muratore\Spectral_Transfer\build\CMakeFiles\5295b641c5ea5fe92bf98454119819b7\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{824B1058-048E-3243-8FEB-18C983C9CCCD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

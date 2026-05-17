@@ -1,0 +1,7 @@
+C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer_autogen\mocs_compilation_Debug.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\mocs_compilation_Debug.obj
+C:\Users\Luciano Muratore\Spectral_Transfer\src\main.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\main.obj
+C:\Users\Luciano Muratore\Spectral_Transfer\src\audio\AudioBuffer.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\AudioBuffer.obj
+C:\Users\Luciano Muratore\Spectral_Transfer\src\audio\StftProcessor.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\StftProcessor.obj
+C:\Users\Luciano Muratore\Spectral_Transfer\src\audio\SpectralTransfer.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\SpectralTransfer.obj
+C:\Users\Luciano Muratore\Spectral_Transfer\src\gui\MainWindow.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\MainWindow.obj
+C:\Users\Luciano Muratore\Spectral_Transfer\src\gui\SpectrogramWidget.cpp;C:\Users\Luciano Muratore\Spectral_Transfer\build\SpectralTransfer.dir\Debug\SpectrogramWidget.obj

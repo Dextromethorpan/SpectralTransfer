@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_SpectralTransfer_FILE C:/Users/Luciano Muratore/Spectral_Transfer/build/Debug/SpectralTransfer.exe)
+set(__QT_DEPLOY_TARGET_SpectralTransfer_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_SpectralTransfer_RUNTIME_DLLS C:/Users/Luciano Muratore/Spectral_Transfer/build/vcpkg_installed/x64-windows/debug/bin/fftw3f.dll;C:/Users/Luciano Muratore/Spectral_Transfer/build/vcpkg_installed/x64-windows/debug/bin/portaudio.dll;C:/Users/Luciano Muratore/Spectral_Transfer/build/vcpkg_installed/x64-windows/debug/bin/sndfile.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Widgetsd.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Guid.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Cored.dll)

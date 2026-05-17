@@ -1,0 +1,3 @@
+C:/Users/Luciano Muratore/Spectral_Transfer/build/CMakeFiles/SpectralTransfer.dir
+C:/Users/Luciano Muratore/Spectral_Transfer/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Luciano Muratore/Spectral_Transfer/build/CMakeFiles/ZERO_CHECK.dir
